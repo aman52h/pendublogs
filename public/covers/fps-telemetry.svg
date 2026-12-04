@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#0B0F19"/>
+  <rect x="110" y="90" width="980" height="450" rx="26" fill="#111827" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="2"/>
+  <!-- Frame-time stability line vs spike -->
+  <path d="M170 390 L260 385 L340 392 L420 220 L480 388 L560 390 L640 386 L720 391 L820 388 L920 389 L1020 386" fill="none" stroke="#F43F5E" stroke-width="3.5" stroke-dasharray="8 6" opacity="0.8"/>
+  <path d="M170 430 L280 428 L400 426 L520 428 L640 427 L760 429 L880 427 L1020 428" fill="none" stroke="#10B981" stroke-width="5" stroke-linecap="round"/>
+  <rect x="170" y="145" width="220" height="44" rx="12" fill="#10B981" fill-opacity="0.15" stroke="#10B981" stroke-width="1.5"/>
+  <text x="195" y="173" fill="#34D399" font-family="sans-serif" font-size="18" font-weight="700">6.9ms LOCKED</text>
+  <rect x="420" y="145" width="240" height="44" rx="12" fill="#F43F5E" fill-opacity="0.15" stroke="#F43F5E" stroke-width="1.5"/>
+  <text x="445" y="173" fill="#FDA4AF" font-family="sans-serif" font-size="18" font-weight="700">SPIKE: 24.2ms</text>
+</svg>
