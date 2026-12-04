@@ -19,3 +19,18 @@ Then open `http://localhost:3001`.
 ```bash
 npm test
 ```
+
+## Deploy to Cloudflare (Workers + D1 + Static Assets)
+1. Authenticate Wrangler once:
+   ```bash
+   npx wrangler login
+   ```
+2. Create the D1 database and update `database_id` in `wrangler.jsonc`:
+   ```bash
+   npx wrangler d1 create pendublogs-db
+   ```
+3. Build and deploy:
+   ```bash
+   npm run cf:deploy
+   ```
+   *(You can also connect `aman52h/pendublogs` directly in the **Cloudflare Dashboard → Workers & Pages → Create → Import a repository**, bind a D1 database as `DB`, set build command `npm run build`, and deploy automatically on every Git push!)*
